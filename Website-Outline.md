@@ -77,7 +77,7 @@ The library has yet to be fully mapped out, so add to this section as needed.
 
 ### ./Contact
 
-An actual form to contact us, instead of just a mailto: link
+An actual form to contact us, "Contact Us" Link should be a link to the contact form, and also the contact form should include our email at the top. Last year we just had our email that linked to our contact us form.
 
 ### ./Schedule
 
