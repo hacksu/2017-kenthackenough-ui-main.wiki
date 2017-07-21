@@ -42,12 +42,20 @@ The apply page allows you to customize your character, and then, as the user typ
 
 ### Application Info: 
 * Name
-* Email
+* Email ( THIS SHOULD ALREADY BE COLLECTED WHEN THEY SIGN IN WITH PASSWORD )
 * School
+* Age
+* Class (Freshmen, Junior, Sophomore, Senior)
+* Gender
+* Phone Number 
+* T-shirt size (S-XXXL)
 * \# of Hackathons Attended
 * Travel reimbursement
-* Gender
-* [Sami or nick should write more here]
+* Dietary Restrictions
+* Github/LinkedIn
+* Resume Upload
+* Checkbox MLH Code of Conduct (REQUIRED TO CONTINUE)
+* Checkbox MLH Datasharing policy (REQUIRED TO CONTINUE)
 
 ## - - - - -  ./Sponsors - - - - - 
 
