@@ -1,3 +1,5 @@
+# KHE Dev Team Resources
+
 These pages are meant to be a resource for our developers to help us stay organized, cooperative, and on schedule.  
 
 If you want to see the full vision of the site, check out our [website outline](https://github.com/hacksu/2017-kenthackenough-ui-main/wiki/Website-Outline)
