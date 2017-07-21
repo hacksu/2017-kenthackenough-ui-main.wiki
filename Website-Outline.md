@@ -59,7 +59,7 @@ The apply page allows you to customize your character, and then, as the user typ
 
 ## - - - - -  ./Sponsors - - - - - 
 
-By September, the Sponsor page should have the logos of all the sponsors we have, as well as a blurb directed towards potential sponsors, and possibly a thank you to our sponsors.
+By September, the Sponsor page should have the logos of all the sponsors we have, as well as a blurb directed towards potential sponsors, and possibly a thank you to our sponsors. PayPal Payment on the site for sponsors. (I highly recommend making this section scrollable somehow!)
 
 ## - - - - -  ./About - - - - - 
 
