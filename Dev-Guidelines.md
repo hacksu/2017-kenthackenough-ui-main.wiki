@@ -24,7 +24,7 @@ Basic commands:
 
 ## Workflow
 
-Once you're familiar with what we're trying to do with the site, and you have the code up and running, you're ready to start contributing. You have two options:
+Once you're [familiar with what we're trying to do with the site](https://github.com/hacksu/2017-kenthackenough-ui-main/wiki/Website-Outline), and you have the code up and running, you're ready to start contributing. You have two options:
 
 1.) You can look at the "Issues" section, and find something that needs done, or
 
