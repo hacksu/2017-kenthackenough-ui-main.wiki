@@ -64,7 +64,7 @@ Add and commit your changes, and push them to the appropriate branch.  You can a
 
 `git add *`
 
-`git commit -m "Adds x feature, closes #12`
+`git commit -m "Adds x feature, closes #12"`
 
 `git push`
 
