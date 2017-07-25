@@ -5,7 +5,7 @@ KHE's theme this year is 8-bit retro gaming party.  Pages are either 'playable',
 
 This guide outlines the ULTIMATE GOAL website, which won't be achieved until milestone 3. 
 
-## An Intro to our VUE Environment
+### An Intro to our VUE Environment
 
 If you're familiar with Vue and Vue projects, you can skip this section!
 
