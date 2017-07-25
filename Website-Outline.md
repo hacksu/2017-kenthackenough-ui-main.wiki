@@ -5,6 +5,16 @@ KHE's theme this year is 8-bit retro gaming party.  Pages are either 'playable',
 
 This guide outlines the ULTIMATE GOAL website, which won't be achieved until milestone 3. 
 
+## An Intro to our VUE Environment
+
+If you're familiar with Vue and Vue projects, you can skip this section!
+
+If you're completely new to Vue, you should check out [the Vue 2.0 docs](https://vuejs.org/v2/guide/) in addition to this guide.
+
+Vue works like a tree, where each branch is a 'component'.  Khe.io will really always just point to index.html, which loads main.js.  In index.html, there's a tag called <router-view>, which will load a component according to the routing guide in routes.js.  For example, if you go to khe.io/ , it will load the "Home" component from that folder.  
+
+The "home" component then has it's own components, which you can see are loaded through home.js, and inserted into the html as tags such as <person> in home.html
+
 ### Site Navigation
 
 The main page should always load from khe.io, unless possibly a user is logged in and has cookies pointing them somewhere else. 
